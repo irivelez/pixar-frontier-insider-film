@@ -1,0 +1,8 @@
+.venv/
+out/
+renders/
+frames/
+*.blend
+*.mp4
+*.wav
+.env*
